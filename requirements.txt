@@ -1,0 +1,11 @@
+selenium>=4.15
+webdriver-manager>=4.0
+python-dotenv>=1.0
+requests>=2.31
+Pillow>=10.0
+pyperclip>=1.8
+pyautogui>=0.9.54
+customtkinter>=5.2
+CTkMessagebox>=2.5
+CTkToolTip>=0.8
+pyotp>=2.9

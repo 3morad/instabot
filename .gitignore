@@ -1,0 +1,34 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# DB + WAL files
+data/bot.db
+data/bot.db-journal
+data/bot.db-wal
+data/bot.db-shm
+
+# Runtime logs and presets
+logs/
+presets/active.json
+
+# Local user content
+content/images/*
+!content/images/.gitkeep
+content/bios.txt
+content/reel_variants/
+content/reels/
+
+# Local account config (real AdsPower profile IDs)
+accounts.txt
+
+# Editors
+.vscode/
+.idea/
+.claude/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db

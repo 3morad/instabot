@@ -1,0 +1,19 @@
+# Format: username,adspower_id,media_folder,follow_list
+#
+#   username      Instagram handle WITHOUT the @ — used as the row key in the DB.
+#                 Must already be logged in inside its AdsPower profile.
+#   adspower_id   The profile ID shown in the AdsPower app (e.g. k1dcxyh7).
+#                 The bot attaches Selenium to that profile's Chrome.
+#   media_folder  (optional) Absolute path to a folder of images this account
+#                 will draw from when posting. Empty = falls back to
+#                 content/images/.
+#   follow_list   (optional) Comma-separated handles (no @) that get added to
+#                 this account's priority-follow queue on warmup start.
+#
+# Copy this file to accounts.txt and fill in real values. accounts.txt is
+# gitignored so your real profile IDs never get committed.
+#
+# Examples:
+# ladyofla,k1dcxqdl,,
+# laurasunshine,k1dcyft6,D:\reels\laura\images,bellahadid,emrata
+# mainchara_la,k1dcyko2,,chrissyteigen

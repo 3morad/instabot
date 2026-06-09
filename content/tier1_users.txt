@@ -1,0 +1,9 @@
+# One @handle per line. These are the "tier 1" follow targets — accounts the
+# bot follows in mini-batches throughout the day. Replace with your niche.
+# Lines starting with # are ignored.
+bellahadid
+emrata
+chrissyteigen
+kyliejenner
+zendaya
+hailey.bieber

@@ -1,0 +1,21 @@
+{
+  "warmup_duration": 60,
+  "warmup_targets": "",
+  "warmup_likes_min": 2,
+  "warmup_likes_max": 6,
+  "warmup_max_follows": 8,
+  "cycle_min": 180,
+  "cycle_max": 360,
+  "comments_min": 4,
+  "comments_max": 6,
+  "scrape_min_hours": 4,
+  "scrape_max_hours": 8,
+  "follow_batch": 20,
+  "unfollow_hours": 2,
+  "outreach_targets": "",
+  "batch_size": 15,
+  "adspower_api_key": "",
+  "grok_key": "",
+  "gemini_key": "",
+  "dry_run": false
+}
